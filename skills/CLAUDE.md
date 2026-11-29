@@ -34,7 +34,6 @@ Failure to follow these patterns creates technical debt and inconsistency across
 | `problem-analysis/`   | Structured problem decomposition          | Understanding complex issues             |
 | `decision-critic/`    | Decision stress-testing and critique      | Validating architectural choices         |
 | `deepthink/`          | Structured reasoning for open questions   | Analytical questions without frameworks  |
-| `codebase-analysis/`  | Systematic codebase exploration           | Repository architecture review           |
 | `prompt-engineer/`    | Prompt optimization and engineering       | Improving agent prompts                  |
 | `incoherence/`        | Consistency detection                     | Finding spec/implementation mismatches   |
 | `doc-sync/`           | Documentation synchronization             | Syncing docs across repos                |

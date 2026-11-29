@@ -30,7 +30,6 @@ from skills.lib.workflow.types import BoundedInt, ChoiceSet, Confidence, Constan
 ITERATING_STEPS = {
     "deepthink": {13},  # iterative_refinement step
     "problem-analysis": {3},  # investigate step
-    "codebase-analysis": {1, 2, 3, 4},  # all steps can iterate
 }
 
 
