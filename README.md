@@ -148,9 +148,7 @@ The workflow for non-trivial changes: explore -> plan -> execute.
 **1. Explore the problem.** Understand what you are dealing with. Figure out the
 solution.
 
-This is relatively free-form. If the project and/or surface area is particularly
-large, use the `codebase-analysis` skill to explore the project's code properly
-before proposing a solution.
+This is relatively free-form.
 
 **2. (Optional) Think it through.** I reach for `deepthink` very often, more than
 any other skill. It handles analytical questions where you do not know the answer
@@ -191,7 +189,6 @@ Where possible, it executes multiple tasks in parallel.
 For detailed breakdowns of each skill, see their READMEs:
 
 - [DeepThink](skills/deepthink/README.md)
-- [Codebase Analysis](skills/codebase-analysis/README.md)
 - [Problem Analysis](skills/problem-analysis/README.md)
 - [Decision Critic](skills/decision-critic/README.md)
 - [Planner](skills/planner/README.md)
@@ -209,8 +206,8 @@ running as a service.
 I started with exploration and analysis in a single prompt:
 
 ```
-Use your codebase analysis skill to briefly explore this C# project,
-with a focus on all the places where debug logs are currently emitted.
+Briefly explore this C# project, with a focus on all the places where
+debug logs are currently emitted.
 
 Then use your problem analysis skill to think through an appropriate
 logging framework:
@@ -220,7 +217,7 @@ logging framework:
    multi-process support
 ```
 
-The codebase analysis found 31 call sites and the Console.WriteLine leakage. The
+The exploration found 31 call sites and the Console.WriteLine leakage. The
 problem analysis evaluated NLog, Serilog, log4net, and
 Microsoft.Extensions.Logging against my constraints.
 

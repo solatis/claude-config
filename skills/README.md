@@ -291,7 +291,7 @@ def format_output(step: int) -> str:
     return format_step(instructions, next_cmd or "", title=f"WORKFLOW - {title}")
 ```
 
-### Pattern 2: Parameterized Steps (codebase-analysis)
+### Pattern 2: Parameterized Steps
 
 Templates and builders are separated. Templates are constants defined in MESSAGE TEMPLATES (step-delimited). Builders compose templates into complete messages.
 
